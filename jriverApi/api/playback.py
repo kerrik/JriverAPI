@@ -1,5 +1,5 @@
-from pymcws.model import Zone, MediaFile
-from pymcws.utils import (
+from jriverApi.model import Zone, MediaFile
+from jriverApi.utils import (
     transform_unstructured_response,
     serialize_file_list,
     transform_mpl_response,

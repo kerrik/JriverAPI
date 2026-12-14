@@ -1,6 +1,6 @@
 from io import BytesIO
-from pymcws.utils import transform_mpl_response
-from pymcws.model import MediaFile, Zone
+from jriverApi.utils import transform_mpl_response
+from jriverApi.model import MediaFile, Zone
 
 
 def get_image(
@@ -22,7 +22,7 @@ def get_image(
     according to your specifications. You can use this method to either format a url for or to
     download the image and return it as a byte array. When returning URLs, be aware that the URL
     will contain information relevant to the media server, possibly a username and password.
-    When requesting an image, pymcws will return an array of bytes that can then be read by your
+    When requesting an image, jriverApi will return an array of bytes that can then be read by your
     favorite library, e.g. in pillow: Image.open(BytesIO(returned_bytes))).
 
     file:       A dictionary of tags, as returned by files_search().

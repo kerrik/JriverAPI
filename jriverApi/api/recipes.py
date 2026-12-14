@@ -1,8 +1,8 @@
-from pymcws.model import Zone
-from pymcws.api.files import search
-from pymcws.utils import escape_for_query
+from jriverApi.model import Zone
+from jriverApi.api.files import search
+from jriverApi.utils import escape_for_query
 from typing import List, Dict
-from pymcws.api.playback import shuffle, repeat
+from jriverApi.api.playback import shuffle, repeat
 
 
 def play_album(

@@ -1,4 +1,4 @@
-from pymcws.utils import transform_unstructured_response
+from jriverApi.utils import transform_unstructured_response
 
 
 def alive(media_server):

@@ -7,7 +7,7 @@ with open("history.md") as history_file:
     HISTORY = history_file.read()
 
 setup_args = dict(
-    name="pymcws",
+    name="jriverApi",
     version="1.1.0",
     description="Python API for the MCWS interface of JRiver Media Center",
     long_description_content_type="text/markdown",

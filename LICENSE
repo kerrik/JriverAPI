@@ -1,6 +1,11 @@
 MIT License
 
-Copyright (c) 2019 Keno März
+Copyright (c) 2026 Peder 'kerrik' Nordenstad
+
+jriverApi is a clone of pymcws (https://github.com/kenomaerz/pymcws),
+Copyright (c) 2019 Keno März, which is also released under the MIT License.
+The original license is kept in the file LICENSE-pymcws and continues to
+apply to the portions of this software that come from pymcws.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

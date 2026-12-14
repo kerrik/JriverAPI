@@ -1,5 +1,5 @@
-from pymcws.model import MediaFile
-from pymcws.utils import (
+from jriverApi.model import MediaFile
+from jriverApi.utils import (
     transform_semistructured_response,
     transform_list_response,
     transform_unstructured_response,
@@ -86,7 +86,7 @@ def fields(media_server):
     }
 
     root = ElementTree.fromstring(response.content)
-    for item in root:
+    for item in root.iter("Field"):
         name = item.attrib["Name"]
         data_type = item.attrib["DataType"]
         result[name] = {

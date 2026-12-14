@@ -1,4 +1,4 @@
-import pymcws as mcws
+import jriverApi as mcws
 import time
 from datetime import timedelta
 
@@ -10,12 +10,13 @@ from datetime import timedelta
 # Alternatively, just use the keyword 'localhost' if the instance runs on your machine,
 # this avoids the delay of resolving the access key.
 office = mcws.get_media_server("localhost", "readonly", "supersecretpassword")
+print(office)
 
 # Recipes bundle commonly used tasks into simple methods
 # Query files via query recipe
-files = mcws.recipes.query_album(office, "Ludovico Einaudi", "I Giorni")
+files = mcws.recipes.query_album(office, "ZZ Top", "Old Man")
 # files are dictionaries of tags. Tags are automatically converted to the correct python type.
-# This conversion happens both ways transparently. Just use the python types, pymcws takes care of the rest
+# This conversion happens both ways transparently. Just use the python types, jriverApi takes care of the rest
 print(files[0]["Date"])
 print(files[0]["Name"])
 print(files[0]["Duration"])
@@ -35,7 +36,7 @@ print(files[0].changed_fields)
 # If you don't want to persist all changes, filter the fields you want to edit:
 # office.file.set_info(files[0], {"Name", "Rating"})
 
-# You can use lists of files all over pymcws, e.g. to set a playlist
+# You can use lists of files all over jriverApi, e.g. to set a playlist
 files.pop(0)
 office.playback.set_playlist(files=files)
 time.sleep(3)

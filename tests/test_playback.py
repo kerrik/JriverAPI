@@ -1,5 +1,5 @@
 import unittest
-import pymcws as mcws
+import jriverApi as mcws
 import time
 
 """

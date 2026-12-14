@@ -1,4 +1,4 @@
-from pymcws.model import MediaFile
+from jriverApi.model import MediaFile
 
 
 def set_info(

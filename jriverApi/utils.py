@@ -1,4 +1,4 @@
-from pymcws.model import MediaFile
+from jriverApi.model import MediaFile
 from datetime import datetime, timedelta
 from xml.etree import ElementTree
 

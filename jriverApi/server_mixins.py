@@ -12,15 +12,15 @@ class MediaServerDummy:
 
 
 class File(MediaServerDummy):
-    from pymcws.api.file import set_info
+    from jriverApi.api.file import set_info
 
 
 class Files(MediaServerDummy):
-    from pymcws.api.files import get_image, search, transform_mpl_response
+    from jriverApi.api.files import get_image, search, transform_mpl_response
 
 
 class Library(MediaServerDummy):
-    from pymcws.api.library import (
+    from jriverApi.api.library import (
         create_file,
         get_default,
         get_list,
@@ -31,7 +31,7 @@ class Library(MediaServerDummy):
 
 
 class Playback(MediaServerDummy):
-    from pymcws.api.playback import (
+    from jriverApi.api.playback import (
         command,
         loadDSPreset,
         mute,
@@ -54,7 +54,7 @@ class Playback(MediaServerDummy):
 
 
 class Recipes(MediaServerDummy):
-    from pymcws.api.recipes import (
+    from jriverApi.api.recipes import (
         play_album,
         play_keyword,
         query_album,

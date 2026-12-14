@@ -5,9 +5,9 @@ import logging
 from xml.etree import ElementTree
 import urllib
 from datetime import datetime
-from pymcws.exceptions import UnresolvableKeyError
-from pymcws.server_mixins import Library, Playback, File, Files, Recipes
-from pymcws.api.library import fields as lib_fields
+from jriverApi.exceptions import UnresolvableKeyError
+from jriverApi.server_mixins import Library, Playback, File, Files, Recipes
+from jriverApi.api.library import fields as lib_fields
 
 
 URL_KEYLOOKUP = "http://webplay.jriver.com/libraryserver/lookup"

@@ -4,7 +4,7 @@ Pipfile.lock
 # distribution
 build/*
 dist/*
-pymcws.egg*
+jriverApi.egg*
 __pycache__
 
 # private testing files that may contain access keys
